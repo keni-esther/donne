@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sécurité Urbaine</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="card">
+    <h1>🛡️ Sécurité</h1>
+    <p class="subtitle">Entrez une ville pour analyser sa sécurité</p>
+
+    <div class="input-row">
+        <div>
+            <label>Pays</label>
+            <input id="country" type="text" placeholder="France, Japon..." />
+        </div>
+        <div>
+            <label>Ville</label>
+            <input id="city" type="text" placeholder="Paris, Tokyo..." />
+        </div>
+    </div>
+
+   <button id="btn" onclick="analyze()">Analyser la sécurité</button>
+
+    <div class="loader" id="loader">
+        <div class="spinner"></div>
+        Analyse de la base de données...
+    </div>
+
+    <div class="error" id="error"></div>
+
+    <div class="result" id="result">
+        <div class="result-header">
+            <div>
+                <div class="result-city" id="res-city"></div>
+                <div class="result-country" id="res-country"></div>
+            </div>
+            <div>
+                <div class="score-badge" id="res-score"></div>
+                <div class="score-label" id="res-label">Score Global</div>
+            </div>
+        </div>
+        <div class="indicators">
+            <div class="indicator">
+                <span class="indicator-name">Sécurité générale</span>
+                <span class="indicator-value" id="v1">—</span>
+            </div>
+            <div class="indicator">
+                <span class="indicator-name">Criminalité</span>
+                <span class="indicator-value" id="v2">—</span>
+            </div>
+            <div class="indicator">
+                <span class="indicator-name">Sécurité la nuit</span>
+                <span class="indicator-value" id="v3">—</span>
+            </div>
+        </div>
+        <div class="tip" id="res-tip"></div>
+    </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
